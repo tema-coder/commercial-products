@@ -17,16 +17,15 @@
 
 | Проект | Задача | Стек | Результат |
 |:--|:--|:--|:--|
-| [RAG-парсер документов](https://github.com/tema-coder/RAG_VERSION_1) | Парсинг 8 форматов в Markdown и гибридный чанкинг для RAG | `Python` `FastAPI` `Streamlit` `chonkie` | MVP: REST API + UI, тесты, CPU-only |
+| [BEAR RAG — RAG-платформа](https://github.com/tema-coder/RAG_VERSION_1) | Парсинг 17 форматов, гибридный поиск, API и стенд | `Python` `FastAPI` `Qdrant` `Streamlit` | MVP 0.1: 433 + 135 тестов |
 | [Промпты для задач](https://github.com/tema-coder/prompts_for_every_situation) | Библиотека промптов для повседневных и ML-задач | `Prompt engineering` `LLM` | 4 тематических раздела |
 
-### RAG-парсер документов
+### BEAR RAG
 
-Бэкенд-сервис на Python: PDF, DOCX, HTML, TXT/MD, XLSX/XLS и CSV конвертируются
-в Markdown с опциональным чанкингом. Таблицы всегда обрабатываются отдельным
-`TableChunker` (Markdown для LLM и естественный язык для эмбеддинга), текст —
-`token` / `sentence` / `semantic` на выбор. Собственные парсеры для Excel и CSV,
-валидные Markdown-таблицы, объединённые ячейки, FastAPI и Streamlit UI.
+End-to-end RAG-платформа: 17 расширений на входе, парсинг с сохранением таблиц и
+breadcrumb, гибридный поиск dense + sparse через RRF и реранк, parent-child и
+дедупликация. Production-срез на FastAPI + worker, стенд на Streamlit для
+диагностики каждого этапа и офлайн-бенчмарк retrieval-качества.
 
 ## Продуктовые кейсы
 
